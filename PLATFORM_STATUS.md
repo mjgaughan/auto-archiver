@@ -1,12 +1,12 @@
 # Platform Status
 
-Last run: 2026-11-30T18:16:25.687921+00:00  
+Last run: 2026-12-07T18:21:04.718832+00:00  
 Auto Archiver version: 1.2.9
 
 | Platform | Content Type | Config | Accessible | Archived |
 |----------|-------------|--------|------------|----------|
 | youtube | video | barebones | :x: | :x: |
-| tiktok | video | barebones | :white_check_mark: | :white_check_mark: |
+| tiktok | video | barebones | :x: | :x: |
 | bluesky | video | barebones | :white_check_mark: | :white_check_mark: |
 | bluesky | multi_image | barebones | :white_check_mark: | :white_check_mark: |
 | bluesky | single_image | barebones | :white_check_mark: | :white_check_mark: |
